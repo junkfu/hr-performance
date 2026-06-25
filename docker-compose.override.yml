@@ -1,0 +1,7 @@
+# 本地覆寫：3306 被其他專案（icryo-hr）的 MySQL 占用，本專案對外改用 3307。
+# 此檔僅供本機使用，不影響共用的 docker-compose.yml。
+services:
+  mysql:
+    # !override 取代（而非附加）base 的 ports 清單，避免同時綁 3306
+    ports: !override
+      - "3307:3306"

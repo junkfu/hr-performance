@@ -1,0 +1,1 @@
+ALTER TABLE `employees` ADD `status` enum('active','on_leave','terminated') DEFAULT 'active' NOT NULL;

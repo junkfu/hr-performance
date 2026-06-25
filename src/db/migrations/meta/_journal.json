@@ -1,0 +1,40 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1779670075907,
+      "tag": "0000_fixed_typhoid_mary",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1779686545008,
+      "tag": "0001_tranquil_inhumans",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1779686943900,
+      "tag": "0002_mushy_toad_men",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1779761013736,
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1779889045016,
+      "tag": "0004_furry_pretty_boy",
+      "breakpoints": true
+    }
+  ]
+}
